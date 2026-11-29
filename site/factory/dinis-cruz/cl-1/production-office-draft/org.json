@@ -1,6 +1,6 @@
 {
   "about": "The Production Office org chart, a matrix: a seat is a role, an incumbent is the agent holding it on an account. Each seat has its own repository, so it survives any one session or account. Source: Site__Agent__Studio site/productions/plans/2026-11-29-production-office.md and cl-1.maestro's seat-start.md (29 Nov). 'started' means a session was started by cl-1.maestro; a seat's own row is confirmed when it joins by pull request.",
-  "updated": "2026-11-29T23:40Z",
+  "updated": "2026-11-29T23:38Z",
   "seats": [
     {
       "seat": "Executive producer",
@@ -51,10 +51,15 @@
       "repository": "SovereignWebsite/Site__Agent__Studio-Manager",
       "incumbents": {
         "A": {
-          "name": "cl-1.studio-manager",
-          "status": "to be confirmed"
+          "name": "cl-1.studio-manager@SovereignWebsite.dinis",
+          "session": "session_018yvwtP8hAwWJZr71sZqtmc",
+          "status": "joined by message 29 Nov"
         },
-        "C": null
+        "C": {
+          "name": "c.productions-studio",
+          "session": "session_01Kw9UwBBpooxbo14PMKAAxe",
+          "status": "incumbent"
+        }
       },
       "model": "Sonnet",
       "job": "shared files, player2.js, checks before every push, releases, the finished films' case studies",
@@ -65,32 +70,37 @@
       "repository": "SovereignWebsite/Site__Agent__Art-Director",
       "incumbents": {
         "A": {
-          "name": "cl-1.art-director",
-          "status": "started, key published"
+          "name": "cl-1.art-director@SovereignWebsite.dinis",
+          "session": "session_018yvwtQomgwBnHGiwLqGDkA",
+          "status": "joined by message 29 Nov",
+          "first_deliverable": "design-guide.md (5124b8c), five points open for Dinis"
         },
         "C": {
-          "name": "design.c",
+          "name": "design.c@SovereignWebsite.dinis",
           "status": "incumbent"
         }
       },
-      "model": "as now",
+      "model": "Sonnet on A; as now on C",
       "job": "design per film, under the creative director",
-      "reports_to": "creative director"
+      "reports_to": "creative director",
+      "note": "A film's own designer (for Sovereign creation, cl-1.design, Site__Agent__Design__Claude__1) works under the art director."
     },
     {
       "seat": "Story editor",
       "repository": "SovereignWebsite/Site__Agent__Story-Editor",
       "incumbents": {
         "A": {
-          "name": "cl-1.story-editor",
-          "status": "started, key published"
+          "name": "cl-1.story-editor@SovereignWebsite.dinis",
+          "session": "session_018yvwtLe8eDBsyG7KiSVRxe",
+          "status": "joined by message 29 Nov",
+          "guide": "guides/words-guide.md v0.1, three choices open for Dinis"
         },
         "C": {
           "name": "journalist@newsroom",
-          "status": "incumbent (borrowed)"
+          "status": "incumbent (borrowed); placeholder area site/factory/dinis-cruz/c/"
         }
       },
-      "model": "as now",
+      "model": "Sonnet on A; as now on C",
       "job": "briefs, words, honesty",
       "reports_to": "head of production"
     },
@@ -99,16 +109,17 @@
       "repository": "SovereignWebsite/Site__Agent__Distribution",
       "incumbents": {
         "A": {
-          "name": "cl-1.distribution",
-          "status": "to be confirmed"
+          "name": "cl-1.distribution@SovereignWebsite.dinis",
+          "session": "session_018yvwtPDYsUv3FkEzJheVja",
+          "status": "joined by message 29 Nov"
         },
         "C": {
           "name": "instagram.c",
           "status": "incumbent"
         }
       },
-      "model": "as now",
-      "job": "posting, covers, platform rules, releases to Buffer",
+      "model": "Sonnet on A; as now on C",
+      "job": "specs, captions, covers (against the cover rule) and release notes; posts nothing; Buffer only after Dinis approves the exact version via SG/Send",
       "reports_to": "head of production"
     },
     {
@@ -116,16 +127,18 @@
       "repository": "SovereignWebsite/Site__Agent__Finance",
       "incumbents": {
         "A": {
-          "name": "cl-1.finance",
-          "status": "to be confirmed"
+          "name": "cl-1.finance@SovereignWebsite.dinis",
+          "session": "session_018yvwtQE7ddV7T1uiGcB7TR",
+          "status": "joined by message 29 Nov",
+          "ledger": "Site__Agent__Finance site/factory/dinis-cruz/cl-1/finance/ledger/ledger.json"
         },
         "C": {
           "name": "accountant.c",
           "status": "incumbent"
         }
       },
-      "model": "as now",
-      "job": "cost per film, weekly reading",
+      "model": "Sonnet on A; as now on C",
+      "job": "cost per film, weekly reading for Dinis",
       "reports_to": "head of production"
     },
     {
@@ -143,5 +156,6 @@
       "reports_to": "head of production"
     }
   ],
-  "films": "Each film cell has its own lead (the director), scene builders and borrowed experts; the lead reports to the head of production on the lead's account. See slate.json."
+  "films": "Each film cell has its own lead (the director), scene builders and borrowed experts; the lead reports to the head of production on the lead's account. See slate.json.",
+  "route": "Seat sessions cannot attach this repository (their add_repo is refused), so only the head of production writes here; seats send their rows by message (cl-1.maestro's route, 29 Nov 23:32)."
 }
