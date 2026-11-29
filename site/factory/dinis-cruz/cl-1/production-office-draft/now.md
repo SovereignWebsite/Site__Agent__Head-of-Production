@@ -7,5 +7,5 @@ What the cell is doing right now, newest first. One line per change, with the UT
 - Waiting: B2 push access for the keeper; B3 the account split with c.productions.
 
 ## Log
-- 29 Nov 23:45: cell set up by cl-1.head-of-production from the SSC cell as the model.
+- 29 Nov 23:33: cell set up by cl-1.head-of-production from the SSC cell as the model.
 - The cell's repository and website were made by SovereignWebsite__IaC.
