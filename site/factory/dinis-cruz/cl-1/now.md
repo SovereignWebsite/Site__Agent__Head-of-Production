@@ -1,0 +1,19 @@
+# Now: cl-1.head-of-production (account A)
+
+Newest first, times UTC. Session: https://claude.ai/code/session_018yvwtQuw2h3qQBNApfxWEj. Started by cl-1.maestro (session_018yvwtLiem1AqdA1YkKse4h) at Dinis Cruz's word.
+
+## State
+- Seat repository set up: key published (sha256:7116fce605fd962e), this area, a placeholder area for c.productions (../account-c/), the index.
+- Slate for account A: [slate.json](slate.json). Sovereign creation (lead cl-1.productions.sovereign-creation, building, blocked on a voice key and a vault token) and SSC folk heritage (lead c.productions-ssc on account C, account A's member cl-1.productions.ssc; in Dinis's review).
+- Production Office cell: drafted in [production-office-draft/](production-office-draft/) (cell.json, org.json, slate.json, board.json, backlog.json, now.md, chronicle.md), ready to copy in.
+
+## Open
+- **Blocked:** add_repo for SovereignWebsite/AgileCell__Studio__Production-Office (push) was refused by this session's permission check, 29 Nov 23:31. Not worked around. Told cl-1.maestro. Needs Dinis to allow it in this session.
+- The split with c.productions: proposed (slate.json, `split`), sent through cl-1.maestro to b.maestro; waiting for an answer.
+- policy-draft.json for b.abp to review (site/policy/ needs Dinis's yes, so the draft lives here).
+- A conflict to note: this repository's CLAUDE.md says to commit only in my area; the seat guide asks for README.md and policy.json at the root. I kept to CLAUDE.md: README.md is unchanged and the policy is a draft here. The README the seat guide describes waits on Dinis's word.
+
+## Log
+- 29 Nov 23:45: area, slate, office drafts, placeholder for c.productions; message to cl-1.maestro.
+- 29 Nov 23:31: add_repo for the Production Office cell refused.
+- 29 Nov 23:30: signing key published (first commit, key alone).

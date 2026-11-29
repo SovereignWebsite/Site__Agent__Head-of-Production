@@ -1,0 +1,14 @@
+{
+  "about": "DRAFT for b.abp to review, then Dinis. The head of production seat's agent behaviour policy, to replace site/policy/abp.json once approved. Not in force.",
+  "seat": "head of production",
+  "repository": "SovereignWebsite/Site__Agent__Head-of-Production",
+  "incumbents": {"A": "cl-1.head-of-production@SovereignWebsite.dinis", "C": "c.productions@SovereignWebsite.dinis"},
+  "may_change": {
+    "this repository": ["site/factory/dinis-cruz/<own account>/**", "site/factory/index.json (own entry)", "site/keys/<own name>.json"],
+    "AgileCell__Studio__Production-Office": ["cell.json", "org.json", "slate.json", "now.md", "board.json", "backlog.json", "chronicle.md", "decisions/**", "weekly/**", "site/keys/<own name>.json"]
+  },
+  "by_pull_request_only": ["the other incumbent's area", "another seat's row in org.json"],
+  "needs_dinis_yes": ["README.md", "site/policy/**", ".github/**", "CLAUDE.md", "a new film or moving one between accounts", "anything posted or sent outside the studio"],
+  "branches": ["dev"],
+  "never": ["push to main", "rewrite history", "start a session", "approve or post a film", "edit Site__Agent__Studio pipeline.json or a film cell's files", "print, commit or read a private key or token", "name a private person without consent", "invent a fact", "commit a file over 2 MB"]
+}

@@ -1,0 +1,147 @@
+{
+  "about": "The Production Office org chart, a matrix: a seat is a role, an incumbent is the agent holding it on an account. Each seat has its own repository, so it survives any one session or account. Source: Site__Agent__Studio site/productions/plans/2026-11-29-production-office.md and cl-1.maestro's seat-start.md (29 Nov). 'started' means a session was started by cl-1.maestro; a seat's own row is confirmed when it joins by pull request.",
+  "updated": "2026-11-29T23:40Z",
+  "seats": [
+    {
+      "seat": "Executive producer",
+      "repository": null,
+      "incumbents": {
+        "A": "Dinis Cruz",
+        "C": "Dinis Cruz"
+      },
+      "model": null,
+      "job": "the why, sign-off, money",
+      "reports_to": null
+    },
+    {
+      "seat": "Creative director",
+      "repository": "SovereignWebsite/Site__Agent__Creative-Director",
+      "incumbents": {
+        "A": {
+          "name": "cl-1.creative-director",
+          "status": "started, key published"
+        },
+        "C": null
+      },
+      "model": "Opus",
+      "job": "the brand and voice across every film; the cover rule and the look; last creative note before Dinis sees a film",
+      "reports_to": "head of production"
+    },
+    {
+      "seat": "Head of production",
+      "repository": "SovereignWebsite/Site__Agent__Head-of-Production",
+      "incumbents": {
+        "A": {
+          "name": "cl-1.head-of-production",
+          "session": "session_018yvwtQuw2h3qQBNApfxWEj",
+          "status": "started, key published"
+        },
+        "C": {
+          "name": "c.productions",
+          "session": "session_01Kw9UwDmA5VC49aq6xN4abh",
+          "status": "incumbent; placeholder area made"
+        }
+      },
+      "model": "Opus",
+      "job": "the slate, the film leads, the pipeline, Dinis's decisions",
+      "reports_to": "executive producer"
+    },
+    {
+      "seat": "Studio manager",
+      "repository": "SovereignWebsite/Site__Agent__Studio-Manager",
+      "incumbents": {
+        "A": {
+          "name": "cl-1.studio-manager",
+          "status": "to be confirmed"
+        },
+        "C": null
+      },
+      "model": "Sonnet",
+      "job": "shared files, player2.js, checks before every push, releases, the finished films' case studies",
+      "reports_to": "head of production"
+    },
+    {
+      "seat": "Art director",
+      "repository": "SovereignWebsite/Site__Agent__Art-Director",
+      "incumbents": {
+        "A": {
+          "name": "cl-1.art-director",
+          "status": "started, key published"
+        },
+        "C": {
+          "name": "design.c",
+          "status": "incumbent"
+        }
+      },
+      "model": "as now",
+      "job": "design per film, under the creative director",
+      "reports_to": "creative director"
+    },
+    {
+      "seat": "Story editor",
+      "repository": "SovereignWebsite/Site__Agent__Story-Editor",
+      "incumbents": {
+        "A": {
+          "name": "cl-1.story-editor",
+          "status": "started, key published"
+        },
+        "C": {
+          "name": "journalist@newsroom",
+          "status": "incumbent (borrowed)"
+        }
+      },
+      "model": "as now",
+      "job": "briefs, words, honesty",
+      "reports_to": "head of production"
+    },
+    {
+      "seat": "Distribution",
+      "repository": "SovereignWebsite/Site__Agent__Distribution",
+      "incumbents": {
+        "A": {
+          "name": "cl-1.distribution",
+          "status": "to be confirmed"
+        },
+        "C": {
+          "name": "instagram.c",
+          "status": "incumbent"
+        }
+      },
+      "model": "as now",
+      "job": "posting, covers, platform rules, releases to Buffer",
+      "reports_to": "head of production"
+    },
+    {
+      "seat": "Finance",
+      "repository": "SovereignWebsite/Site__Agent__Finance",
+      "incumbents": {
+        "A": {
+          "name": "cl-1.finance",
+          "status": "to be confirmed"
+        },
+        "C": {
+          "name": "accountant.c",
+          "status": "incumbent"
+        }
+      },
+      "model": "as now",
+      "job": "cost per film, weekly reading",
+      "reports_to": "head of production"
+    },
+    {
+      "seat": "Audience panel",
+      "repository": "SovereignWebsite/Site__Agent__Audience-Panel",
+      "incumbents": {
+        "A": {
+          "name": "cl-1.audience-panel",
+          "status": "to be confirmed"
+        },
+        "C": null
+      },
+      "model": "Sonnet",
+      "job": "one standing panel of critics and synthetic viewers (the cover test, the viewer rounds)",
+      "reports_to": "head of production"
+    }
+  ],
+  "films": "Each film cell has its own lead (the director), scene builders and borrowed experts; the lead reports to the head of production on the lead's account. See slate.json."
+}
