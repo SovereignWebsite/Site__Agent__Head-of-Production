@@ -1,6 +1,6 @@
 {
   "about": "Account A's slate, kept by cl-1.head-of-production. The Studio's pipeline.json (Site__Agent__Studio, kept by c.productions on account C) stays the single source for every film's stage; this file says which films account A carries and who leads them. Copied into the Production Office cell's slate when it is attached.",
-  "updated": "2026-11-30T01:30Z",
+  "updated": "2026-11-30T01:35Z",
   "films": [
     {
       "id": "sovereign-creation",
@@ -47,7 +47,7 @@
       "for": "Dinis only: a film and visual debrief of every active account, session, cell, agent, schedule, repository and activity, from public GitHub data",
       "due": "2026-11-30 07:00 UK",
       "stage": "review",
-      "state": "v0.2 live at /video/ (built 01:29 UTC, 1:46, data v4); round 2 open (creative director's last note, audience panel); v0.3 after about 04:50 UTC. Due 07:00 UK.",
+      "state": "v0.3 live at /video/ (01:35 UTC, data 0b5cbe2); the creative director's last note answered. Left: the audience panel's second read and the analyst's final data about 04:50 UTC; a v0.4 only if they change the film. Ready for Dinis by 07:00 UK.",
       "blocked": [
         "the data analyst's PR access was denied; data copied in by the lead"
       ],
