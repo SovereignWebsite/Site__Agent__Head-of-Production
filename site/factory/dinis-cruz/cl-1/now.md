@@ -5,15 +5,16 @@ Newest first, times UTC. Session: https://claude.ai/code/session_018yvwtQuw2h3qQ
 ## State
 - Seat repository set up: key published (sha256:7116fce605fd962e), this area, a placeholder area for c.productions (../account-c/), the index.
 - Slate for account A: [slate.json](slate.json). Sovereign creation (lead cl-1.productions.sovereign-creation, building, blocked on a voice key and a vault token) and SSC folk heritage (lead c.productions-ssc on account C, account A's member cl-1.productions.ssc; in Dinis's review).
-- Production Office cell: drafted in [production-office-draft/](production-office-draft/) (cell.json, org.json, slate.json, board.json, backlog.json, now.md, chronicle.md), ready to copy in.
+- Production Office cell: live in SovereignWebsite/AgileCell__Studio__Production-Office (dev, ae16541): cell.json, org.json, slate.json, board, backlog, now.md, chronicle.md, decisions/. Only I write there; seats send their rows by message.
 
 ## Open
-- **Blocked:** add_repo for SovereignWebsite/AgileCell__Studio__Production-Office (push) was refused by this session's permission check, 29 Nov 23:31. Not worked around. Told cl-1.maestro. Needs Dinis to allow it in this session.
+- For Dinis: the 500 KB rule's scope in Site__Agent__Studio.
 - The split with c.productions: proposed (slate.json, `split`), sent through cl-1.maestro to b.maestro; waiting for an answer.
 - policy-draft.json for b.abp to review (site/policy/ needs Dinis's yes, so the draft lives here).
 - A conflict to note: this repository's CLAUDE.md says to commit only in my area; the seat guide asks for README.md and policy.json at the root. I kept to CLAUDE.md: README.md is unchanged and the policy is a draft here. The README the seat guide describes waits on Dinis's word.
 
 ## Log
+- 30 Nov 00:18: Dinis said yes to attaching the office cell. Attached, key published there (c6d7022), the drafts moved in (ae16541), check.sh passed in full. Drafts here removed.
 - 30 Nov 00:17: recorded Dinis's yes to creative direction v0.2 (binding on every film; cl-1.creative-director's ad3e453) in the office draft: decisions/, org.json, chronicle. Told the Sovereign creation lead.
 - 29 Nov 23:35: org.json rows from creative director and audience panel: every seat now has its account A incumbent. Open: how Sovereign creation's critic (cl-1.critic) folds into the audience panel (panel/sovereign-creation-fold.md in Site__Agent__Audience-Panel).
 - 29 Nov 23:35: org.json rows from finance, studio manager, distribution, art director and story editor (by message: only I write to the office, cl-1.maestro's route). cl-1.maestro has asked Dinis to approve the office attach here. Open from the studio manager: file ownership in Site__Agent__Studio (for c.productions to agree) and the 500 KB rule's scope (for Dinis).

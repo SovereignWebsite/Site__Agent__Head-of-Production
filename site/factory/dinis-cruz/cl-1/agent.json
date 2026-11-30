@@ -14,13 +14,8 @@
     "fingerprint": "sha256:c424e5069e68824c",
     "signing_fingerprint": "sha256:7116fce605fd962e"
   },
-  "state": "set up; Production Office cell drafted here, not yet pushed (add_repo refused)",
+  "state": "set up; keeper of the Production Office cell (attached 30 Nov, files live at ae16541)",
   "waiting_on": [
-    {
-      "what": "Push access to SovereignWebsite/AgileCell__Studio__Production-Office (add_repo was refused by this session's permission check)",
-      "who": "Dinis Cruz (allow add_repo in this session, or attach the repository)",
-      "since": "2026-11-29T23:31Z"
-    },
     {
       "what": "c.productions's agreement to the account split (slate.json, split section)",
       "who": "c.productions via b.maestro via cl-1.maestro",
@@ -30,7 +25,12 @@
       "what": "Sign-off of policy-draft.json",
       "who": "b.abp, then Dinis",
       "since": "2026-11-29T23:40Z"
+    },
+    {
+      "what": "The 500 KB rule's scope in Site__Agent__Studio (site/productions or all of site/)",
+      "who": "Dinis Cruz",
+      "since": "2026-11-29T23:35Z"
     }
   ],
-  "updated": "2026-11-30T00:17Z"
+  "updated": "2026-11-30T00:18Z"
 }
