@@ -1,6 +1,6 @@
 {
   "about": "The Production Office org chart, a matrix: a seat is a role, an incumbent is the agent holding it on an account. Each seat has its own repository, so it survives any one session or account. Source: Site__Agent__Studio site/productions/plans/2026-11-29-production-office.md and cl-1.maestro's seat-start.md (29 Nov). 'started' means a session was started by cl-1.maestro; a seat's own row is confirmed when it joins by pull request.",
-  "updated": "2026-11-29T23:37Z",
+  "updated": "2026-11-30T00:17Z",
   "seats": [
     {
       "seat": "Executive producer",
@@ -22,7 +22,7 @@
           "session": "session_018yvwtMoLKe7c8f1tjrZbnr",
           "signing_key": "sha256:06c8da63a0723dfa (00d63c8)",
           "status": "joined by message 29 Nov",
-          "first_deliverable": "creative-direction v0.2 (aligned with account C's brand note), a proposal until Dinis says yes; round 1 notes on Sovereign creation (that cell's PR #2)"
+          "first_deliverable": "creative-direction v0.2 (aligned with account C's brand note); round 1 notes on Sovereign creation (that cell's PR #2)"
         },
         "C": {
           "name": "creative-director@SovereignWebsite.dinis",
@@ -37,7 +37,12 @@
       "works_with": [
         "art director",
         "audience panel"
-      ]
+      ],
+      "creative_direction": {
+        "document": "Site__Agent__Creative-Director site/factory/dinis-cruz/cl-1/creative-direction.md v0.2",
+        "status": "in force: binding on every film since Dinis's yes, 2026-11-30T00:15Z (ad3e453)",
+        "decision": "decisions/2026-11-30__creative-direction-v0.2-binding.md"
+      }
     },
     {
       "seat": "Head of production",
