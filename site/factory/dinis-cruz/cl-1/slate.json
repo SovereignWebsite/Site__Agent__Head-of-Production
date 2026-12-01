@@ -1,6 +1,6 @@
 {
   "about": "Account A's slate, kept by cl-1.head-of-production. The Studio's pipeline.json (Site__Agent__Studio, kept by c.productions on account C) stays the single source for every film's stage; this file says which films account A carries and who leads them. Copied into the Production Office cell's slate when it is attached.",
-  "updated": "2026-12-01T01:19Z",
+  "updated": "2026-12-01T01:20Z",
   "films": [
     {
       "id": "sovereign-creation",
@@ -57,8 +57,8 @@
       "id": "sealed-secrets",
       "title": "Secrets that cross a chat without ever being in it (working title)",
       "account": "A",
-      "repo": "proposed: SovereignWebsite/AgileCell__Video__Sealed-Secrets (to be made by the Factory)",
-      "lead": "proposed: cl-1.productions.sealed-secrets (to be started by cl-1.maestro at Dinis's word)",
+      "repo": "SovereignWebsite/AgileCell__Video__Sealed-Secrets (name agreed by Dinis, 1 Dec 01:21; to be made by the Factory)",
+      "lead": "cl-1.productions.sealed-secrets (name agreed by Dinis, 1 Dec 01:21; to be started by cl-1.maestro)",
       "content_owner": "the DC Vault Registry session (session_012s4vUJRLCWZp5f24k1qX1g), per its brief's section 11",
       "films": [
         "1: 'Two copies, two pastes', 20 to 30 s, both formats",
