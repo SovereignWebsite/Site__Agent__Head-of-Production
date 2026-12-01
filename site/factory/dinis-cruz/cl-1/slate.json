@@ -1,6 +1,6 @@
 {
   "about": "Account A's slate, kept by cl-1.head-of-production. The Studio's pipeline.json (Site__Agent__Studio, kept by c.productions on account C) stays the single source for every film's stage; this file says which films account A carries and who leads them. Copied into the Production Office cell's slate when it is attached.",
-  "updated": "2026-12-01T01:27Z",
+  "updated": "2026-12-01T01:49Z",
   "films": [
     {
       "id": "sovereign-creation",
@@ -12,7 +12,7 @@
       "lead_session": "session_018yvwtMeUGSGdtyvDtLfot2",
       "requester": "Mondweep Chakravorty (agreed to be named)",
       "stage": "signed",
-      "state": "Dinis approved v0.12 on 1 Dec 00:37 UTC (\"So I'm happy with v 0.12. You can release that one.\"). Left: release video-v1 with the vault render (the cell's session cannot make releases) and the approval as a signed review record through the site, at Dinis's request. Voice: Dinis, 30 Nov 23:29, \"voice is good\".",
+      "state": "Dinis approved v0.12 on 1 Dec 00:37 UTC (\"So I'm happy with v 0.12. You can release that one.\"). Left: release video-v1 with the vault render (the cell's session cannot make releases) and the approval as a signed review record through the site, at Dinis's request. Voice: Dinis, 30 Nov 23:29, \"voice is good\". Dinis's signed approval of v0.12 through the site, 01:46:58 UTC, all checks passed (dc36714).",
       "blocked": [
         "release video-v1: needs a session allowed to make GitHub releases"
       ],
