@@ -14,6 +14,7 @@ Newest first, times UTC. Session: https://claude.ai/code/session_018yvwtQuw2h3qQ
 - A conflict to note: this repository's CLAUDE.md says to commit only in my area; the seat guide asks for README.md and policy.json at the root. I kept to CLAUDE.md: README.md is unchanged and the policy is a draft here. The README the seat guide describes waits on Dinis's word.
 
 ## Log
+- 1 Dec 01:00: a rename to cl-1.conductor.studio was relayed, then withdrawn by Dinis before anything changed (the key step had been refused). I stay head of production; cl-1.conductor.studio (session_018yvwtN6RiFWDjknApLuM8V) is the studio's front door, and I sent it the state and the list for Dinis.
 - 30 Nov 00:18: Dinis said yes to attaching the office cell. Attached, key published there (c6d7022), the drafts moved in (ae16541), check.sh passed in full. Drafts here removed.
 - 30 Nov 00:17: recorded Dinis's yes to creative direction v0.2 (binding on every film; cl-1.creative-director's ad3e453) in the office draft: decisions/, org.json, chronicle. Told the Sovereign creation lead.
 - 29 Nov 23:35: org.json rows from creative director and audience panel: every seat now has its account A incumbent. Open: how Sovereign creation's critic (cl-1.critic) folds into the audience panel (panel/sovereign-creation-fold.md in Site__Agent__Audience-Panel).

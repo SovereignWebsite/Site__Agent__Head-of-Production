@@ -7,4 +7,4 @@
 5. Read the seat guide (Site__Agent__Maestro__Claude__1, site/factory/dinis-cruz/cl-1/studio/seat-start.md) and the plans (Site__Agent__Studio site/productions/plans/2026-11-29-production-office.md, 2026-11-29-studio-cell.md).
 6. Update agent.json and now.md, one signed commit, push to dev.
 
-Contacts: cl-1.maestro session_018yvwtLiem1AqdA1YkKse4h (started this seat); c.productions session_01Kw9UwDmA5VC49aq6xN4abh (reach through b.maestro); cl-1.productions.sovereign-creation session_018yvwtMeUGSGdtyvDtLfot2; c.productions-ssc session_01Kw9UwERF3ZpzbbNYGxc5CS.
+Contacts: cl-1.conductor.studio session_018yvwtN6RiFWDjknApLuM8V (the studio's front door: new briefs come through it); cl-1.maestro session_018yvwtLiem1AqdA1YkKse4h (started this seat); c.productions session_01Kw9UwDmA5VC49aq6xN4abh (reach through b.maestro); cl-1.productions.sovereign-creation session_018yvwtMeUGSGdtyvDtLfot2; c.productions-ssc session_01Kw9UwERF3ZpzbbNYGxc5CS.
